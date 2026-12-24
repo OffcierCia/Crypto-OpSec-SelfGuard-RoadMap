@@ -426,6 +426,7 @@ A VPN (Virtual Private Network) is an application that increases your online sec
 - The VPN app must reliably encrypt data
 - The VPN app must have a kill-switch, AND lockdown modes!
 - It must not store a single byte of your sensitive data, including email address.
+- After connecting, check that your DNS lookups really go through the tunnel: a [DNS leak test that names the answering resolvers](https://www.anonymflow.com/en/tools/dns-leak-test) and their country shows at once whether your ISP can still see every domain you visit.
 
 One helpful sheet created by someone comparing VPNs in detail is [here](https://docs.google.com/spreadsheets/d/1L72gHJ5bTq0Djljz0P-NCAaURrXwsR1MsLpVmAt3bwg/edit#gid=0)!
 
